@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="880" viewBox="0 0 1160 880" font-family="Segoe UI, Arial, sans-serif">
+  <title>Бизнес-процесс — пользовательский путь</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="880" fill="#f8fafc"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#0f172a">Бизнес-процесс — путь пользователя</text>
+  <text x="40" y="70" font-size="14" fill="#64748b">Основной сценарий: от первого визита до списка покупок. Показаны ключевые ветвления.</text>
+
+  <!-- Дорожки -->
+  <rect x="40" y="92" width="1080" height="24" rx="6" fill="#e2e8f0"/>
+  <text x="56" y="109" font-size="12" font-weight="700" fill="#334155">ЭТАП 1 · ЗНАКОМСТВО (открытая часть)</text>
+
+  <rect x="40" y="330" width="1080" height="24" rx="6" fill="#fef3c7"/>
+  <text x="56" y="347" font-size="12" font-weight="700" fill="#92400e">ЭТАП 2 · ВХОД / РЕГИСТРАЦИЯ</text>
+
+  <rect x="40" y="470" width="1080" height="24" rx="6" fill="#dcfce7"/>
+  <text x="56" y="487" font-size="12" font-weight="700" fill="#166534">ЭТАП 3 · РАБОТА В КАБИНЕТЕ (закрытая часть)</text>
+
+  <!-- ============ ЭТАП 1 ============ -->
+  <rect x="80" y="136" width="180" height="62" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="96" y="160" font-size="13.5" font-weight="600" fill="#0f172a">Открывает сайт</text>
+  <text x="96" y="180" font-size="11.5" fill="#475569">по IP-адресу сервера</text>
+
+  <rect x="310" y="136" width="180" height="62" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="326" y="160" font-size="13.5" font-weight="600" fill="#0f172a">Главная страница</text>
+  <text x="326" y="180" font-size="11.5" fill="#475569">описание возможностей</text>
+
+  <rect x="540" y="136" width="180" height="62" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="556" y="160" font-size="13.5" font-weight="600" fill="#0f172a">«Как это работает»</text>
+  <text x="556" y="180" font-size="11.5" fill="#475569">архитектура и шаги</text>
+
+  <!-- ромб решения -->
+  <path d="M 855 125 L 955 167 L 855 209 L 755 167 Z" fill="#fff" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="855" y="163" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Есть аккаунт?</text>
+  <text x="855" y="180" font-size="11" fill="#475569" text-anchor="middle">решение</text>
+
+  <g stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M 260 167 L 310 167"/>
+    <path d="M 490 167 L 540 167"/>
+    <path d="M 720 167 L 755 167"/>
+  </g>
+
+  <!-- Ветвление: нет аккаунта → регистрация -->
+  <path d="M 855 209 L 855 356" stroke="#dc2626" stroke-width="1.8" fill="none" marker-end="url(#ar)" stroke-dasharray="5 3"/>
+  <text x="866" y="290" font-size="11.5" fill="#b91c1c">нет → регистрация</text>
+
+  <!-- Ветвление: есть аккаунт → вход -->
+  <path d="M 800 190 C 760 230 700 320 660 356" stroke="#16a34a" stroke-width="1.8" fill="none" marker-end="url(#ag)"/>
+  <text x="716" y="270" font-size="11.5" fill="#166534">да → вход</text>
+
+  <!-- ============ ЭТАП 2 ============ -->
+  <rect x="560" y="360" width="200" height="64" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="576" y="384" font-size="13.5" font-weight="600" fill="#0f172a">Форма входа</text>
+  <text x="576" y="403" font-size="11.5" fill="#475569">Reactive Forms + валидация</text>
+
+  <rect x="820" y="360" width="200" height="64" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="836" y="384" font-size="13.5" font-weight="600" fill="#0f172a">Форма регистрации</text>
+  <text x="836" y="403" font-size="11.5" fill="#475569">имя, e-mail, пароль ×2</text>
+
+  <path d="M 820 392 L 760 392" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="790" y="383" font-size="10.5" fill="#64748b" text-anchor="middle">есть аккаунт</text>
+
+  <!-- Отправка на сервер -->
+  <rect x="640" y="458" width="260" height="60" rx="10" fill="#0f172a"/>
+  <text x="770" y="482" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="middle">POST /api/auth/login | register</text>
+  <text x="770" y="501" font-size="11.5" fill="#cbd5e1" text-anchor="middle">bcrypt сверяет пароль → выдаётся JWT</text>
+
+  <g stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M 660 424 L 700 458"/>
+    <path d="M 880 424 L 840 458"/>
+  </g>
+
+  <!-- Ошибка -->
+  <path d="M 640 488 L 430 488" stroke="#dc2626" stroke-width="1.6" fill="none" marker-end="url(#ar)" stroke-dasharray="5 3"/>
+  <text x="450" y="479" font-size="11.5" fill="#b91c1c">неверные данные → 401</text>
+  <rect x="300" y="458" width="128" height="60" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="364" y="483" font-size="12" font-weight="600" fill="#991b1b" text-anchor="middle">Сообщение</text>
+  <text x="364" y="501" font-size="11.5" fill="#991b1b" text-anchor="middle">об ошибке</text>
+  <path d="M 364 458 L 364 424" stroke="#dc2626" stroke-width="1.4" fill="none" marker-end="url(#ar)" stroke-dasharray="5 3"/>
+
+  <!-- Токен → кабинет -->
+  <path d="M 770 518 L 770 548" stroke="#16a34a" stroke-width="2" fill="none" marker-end="url(#ag)"/>
+  <text x="780" y="539" font-size="11.5" fill="#166534">токен в localStorage</text>
+
+  <!-- ============ ЭТАП 3 ============ -->
+  <rect x="580" y="552" width="380" height="56" rx="10" fill="#fff" stroke="#86efac" stroke-width="1.8"/>
+  <text x="770" y="575" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="middle">Личный кабинет · /app/dashboard</text>
+  <text x="770" y="594" font-size="11.5" fill="#475569" text-anchor="middle">authGuard проверил токен и пустил</text>
+
+  <!-- 3 действия -->
+  <rect x="60" y="650" width="240" height="76" rx="10" fill="#fff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="76" y="674" font-size="13" font-weight="600" fill="#0f172a">Добавляет лекарство</text>
+  <text x="76" y="693" font-size="11.5" fill="#475569">название, категория, срок</text>
+  <text x="76" y="711" font-size="11.5" fill="#475569">POST /api/medicines</text>
+
+  <rect x="326" y="650" width="240" height="76" rx="10" fill="#fff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="342" y="674" font-size="13" font-weight="600" fill="#0f172a">Отмечает приём</text>
+  <text x="342" y="693" font-size="11.5" fill="#475569">история + минус 1 остаток</text>
+  <text x="342" y="711" font-size="11.5" fill="#475569">POST /api/intakes</text>
+
+  <rect x="592" y="650" width="240" height="76" rx="10" fill="#fff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="608" y="674" font-size="13" font-weight="600" fill="#0f172a">Смотрит каталог</text>
+  <text x="608" y="693" font-size="11.5" fill="#475569">поиск, фильтры, сортировка</text>
+  <text x="608" y="711" font-size="11.5" fill="#475569">GET /api/medicines</text>
+
+  <rect x="858" y="650" width="240" height="76" rx="10" fill="#fff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="874" y="674" font-size="13" font-weight="600" fill="#0f172a">Собирается в аптеку</text>
+  <text x="874" y="693" font-size="11.5" fill="#475569">экспорт TXT / CSV / печать</text>
+  <text x="874" y="711" font-size="11.5" fill="#475569">данные из кэша сервиса</text>
+
+  <g stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M 700 608 L 200 650"/>
+    <path d="M 750 608 L 460 650"/>
+    <path d="M 800 608 L 720 650"/>
+    <path d="M 850 608 L 900 650"/>
+  </g>
+
+  <!-- Финальное ветвление -->
+  <path d="M 978 726 L 978 760" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M 878 776 L 1078 776 L 978 822 Z" fill="#fff" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="978" y="781" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Есть просроченное?</text>
+  <text x="978" y="799" font-size="11" fill="#475569" text-anchor="middle">директива подсветки + фильтр</text>
+
+  <path d="M 1078 776 L 1120 776" stroke="#dc2626" stroke-width="1.6" fill="none" marker-end="url(#ar)" stroke-dasharray="5 3"/>
+  <text x="1078" y="768" font-size="11" fill="#b91c1c">да</text>
+  <path d="M 878 776 L 800 776" stroke="#16a34a" stroke-width="1.6" fill="none" marker-end="url(#ag)"/>
+  <text x="812" y="768" font-size="11" fill="#166534">нет</text>
+
+  <text x="40" y="856" font-size="12" fill="#64748b">Каждый шаг сопровождается всплывающим уведомлением (тост) об успехе или ошибке; при 401 пользователь возвращается на форму входа с сохранением returnUrl.</text>
+</svg>

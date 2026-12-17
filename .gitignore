@@ -1,0 +1,19 @@
+# Зависимости
+node_modules/
+.npm-cache/
+
+# Сборка
+frontend/dist/
+backend/dist/
+
+# База и секреты
+backend/data/db.json
+backend/data/*.tmp
+backend/.env
+
+# Служебное
+.idea/
+.vscode/
+output/
+_req/
+*.log

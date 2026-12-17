@@ -1,0 +1,28 @@
+{
+  "name": "medkit-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API для SPA «Домашняя аптечка» (NestJS + JSON-хранилище)",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "dev": "tsc -p tsconfig.json && node --watch dist/main.js",
+    "seed": "tsc -p tsconfig.json && node dist/seed.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.7.2",
+    "@nestjs/core": "^12.7.2",
+    "@nestjs/jwt": "^12.0.5",
+    "@nestjs/platform-express": "^12.7.2",
+    "bcryptjs": "^3.0.2",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.15.3",
+    "typescript": "^5.9.2"
+  }
+}
