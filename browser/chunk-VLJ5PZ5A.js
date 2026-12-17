@@ -1,0 +1,1 @@
+import{O as a,Qb as i,T as r}from"./chunk-BHZ7UHDH.js";var o=class e{http=r(i);list(){return this.http.get("/api/intakes")}create(t){return this.http.post("/api/intakes",t)}remove(t){return this.http.delete(`/api/intakes/${t}`)}static \u0275fac=function(n){return new(n||e)};static \u0275prov=a({token:e,factory:e.\u0275fac,providedIn:"root"})};export{o as a};

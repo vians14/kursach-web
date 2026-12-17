@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="780" viewBox="0 0 1120 780" font-family="Segoe UI, Arial, sans-serif">
+  <title>Карта сайта — Домашняя аптечка</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="780" fill="#f8fafc"/>
+
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#0f172a">Карта сайта — «Домашняя аптечка»</text>
+  <text x="40" y="72" font-size="14" fill="#64748b">Прямоугольники — страницы SPA (маршруты Angular), стрелки — переходы пользователя</text>
+
+  <!-- ================= ГРУППА 1: ОТКРЫТАЯ ЧАСТЬ ================= -->
+  <rect x="40" y="100" width="330" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="40" y="100" width="330" height="46" rx="14" fill="#dbeafe"/>
+  <rect x="40" y="132" width="330" height="14" fill="#dbeafe"/>
+  <text x="60" y="129" font-size="15" font-weight="700" fill="#1e40af">1. Открытая часть · /public</text>
+  <text x="60" y="166" font-size="12" fill="#64748b">доступна без авторизации</text>
+
+  <rect x="70" y="180" width="270" height="56" rx="9" fill="#fff" stroke="#93c5fd"/>
+  <text x="86" y="204" font-size="14" font-weight="600" fill="#0f172a">Главная</text>
+  <text x="86" y="223" font-size="12" fill="#475569">/</text>
+
+  <rect x="70" y="258" width="270" height="56" rx="9" fill="#fff" stroke="#93c5fd"/>
+  <text x="86" y="282" font-size="14" font-weight="600" fill="#0f172a">Как это работает</text>
+  <text x="86" y="301" font-size="12" fill="#475569">/about</text>
+
+  <!-- ================= ГРУППА 2: АВТОРИЗАЦИЯ ================= -->
+  <rect x="400" y="100" width="310" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="400" y="100" width="310" height="46" rx="14" fill="#fef3c7"/>
+  <rect x="400" y="132" width="310" height="14" fill="#fef3c7"/>
+  <text x="420" y="129" font-size="15" font-weight="700" fill="#92400e">2. Авторизация · /auth</text>
+  <text x="420" y="166" font-size="12" fill="#64748b">гостевой guard: вход только без сессии</text>
+
+  <rect x="425" y="180" width="260" height="56" rx="9" fill="#fff" stroke="#fbbf24"/>
+  <text x="441" y="204" font-size="14" font-weight="600" fill="#0f172a">Вход</text>
+  <text x="441" y="223" font-size="12" fill="#475569">/auth/login</text>
+
+  <rect x="425" y="258" width="260" height="56" rx="9" fill="#fff" stroke="#fbbf24"/>
+  <text x="441" y="282" font-size="14" font-weight="600" fill="#0f172a">Регистрация</text>
+  <text x="441" y="301" font-size="12" fill="#475569">/auth/register</text>
+
+  <!-- ================= ГРУППА 3: ЗАКРЫТАЯ ЧАСТЬ ================= -->
+  <rect x="740" y="100" width="340" height="430" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="740" y="100" width="340" height="46" rx="14" fill="#dcfce7"/>
+  <rect x="740" y="132" width="340" height="14" fill="#dcfce7"/>
+  <text x="760" y="129" font-size="15" font-weight="700" fill="#166534">3. Закрытая часть · /app</text>
+  <text x="760" y="166" font-size="12" fill="#64748b">authGuard: без JWT → /auth/login</text>
+
+  <!-- список страниц кабинета -->
+  <g font-size="13.5">
+    <rect x="800" y="180" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="201" font-weight="600" fill="#0f172a">Обзор</text>
+    <text x="816" y="219" font-size="11.5" fill="#475569">/app/dashboard</text>
+
+    <rect x="800" y="240" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="261" font-weight="600" fill="#0f172a">Каталог лекарств</text>
+    <text x="816" y="279" font-size="11.5" fill="#475569">/app/medicines</text>
+
+    <rect x="800" y="300" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="321" font-weight="600" fill="#0f172a">Новое лекарство</text>
+    <text x="816" y="339" font-size="11.5" fill="#475569">/app/medicines/new</text>
+
+    <rect x="800" y="360" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="381" font-weight="600" fill="#0f172a">Редактирование</text>
+    <text x="816" y="399" font-size="11.5" fill="#475569">/app/medicines/:id/edit</text>
+
+    <rect x="800" y="420" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="441" font-weight="600" fill="#0f172a">История приёма</text>
+    <text x="816" y="459" font-size="11.5" fill="#475569">/app/history</text>
+
+    <rect x="800" y="480" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="501" font-weight="600" fill="#0f172a">Список в аптеку</text>
+    <text x="816" y="519" font-size="11.5" fill="#475569">/app/shopping</text>
+
+    <rect x="800" y="540" width="255" height="48" rx="9" fill="#fff" stroke="#86efac"/>
+    <text x="816" y="561" font-weight="600" fill="#0f172a">Профиль</text>
+    <text x="816" y="579" font-size="11.5" fill="#475569">/app/profile</text>
+  </g>
+
+  <!-- вертикальная шина навигации внутри кабинета -->
+  <path d="M 778 204 L 778 564" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+    <path d="M 778 204 L 800 204"/>
+    <path d="M 778 264 L 800 264"/>
+    <path d="M 778 324 L 800 324"/>
+    <path d="M 778 384 L 800 384"/>
+    <path d="M 778 444 L 800 444"/>
+    <path d="M 778 504 L 800 504"/>
+    <path d="M 778 564 L 800 564"/>
+  </g>
+
+  <!-- ================= ПЕРЕХОДЫ ================= -->
+  <!-- Главная → Вход -->
+  <path d="M 340 208 L 400 208" stroke="#64748b" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <text x="345" y="199" font-size="11" fill="#475569">Войти</text>
+
+  <!-- Главная → Регистрация -->
+  <path d="M 340 236 C 370 236 370 286 400 286" stroke="#64748b" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <text x="345" y="262" font-size="11" fill="#475569">Регистрация</text>
+
+  <!-- Вход/Регистрация → Кабинет -->
+  <path d="M 685 208 C 720 208 720 204 740 204" stroke="#16a34a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 685 286 C 715 286 720 240 740 240" stroke="#16a34a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+  <text x="690" y="331" font-size="11" fill="#166534">успешный вход</text>
+  <text x="690" y="346" font-size="11" fill="#166534">(JWT в localStorage)</text>
+
+  <!-- Обзор → Каталог (связь через шину) -->
+  <path d="M 927 228 L 927 240" stroke="#94a3b8" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <!-- Каталог → Новое -->
+  <path d="M 927 288 L 927 300" stroke="#94a3b8" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <!-- Каталог → Редактирование -->
+  <path d="M 1050 288 C 1080 288 1080 384 1050 384" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Легенда -->
+  <g font-size="12" fill="#475569">
+    <rect x="40" y="392" width="330" height="150" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <text x="60" y="418" font-size="13" font-weight="700" fill="#0f172a">Обозначения</text>
+    <rect x="60" y="432" width="16" height="12" rx="3" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="86" y="443">открытая часть (без входа)</text>
+    <rect x="60" y="458" width="16" height="12" rx="3" fill="#fef3c7" stroke="#fbbf24"/>
+    <text x="86" y="469">авторизация и регистрация</text>
+    <rect x="60" y="484" width="16" height="12" rx="3" fill="#dcfce7" stroke="#86efac"/>
+    <text x="86" y="495">закрытая часть (только с JWT)</text>
+    <line x1="60" y1="516" x2="76" y2="516" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="86" y="520">вложенный маршрут</text>
+  </g>
+
+  <!-- Итоговая подпись -->
+  <rect x="40" y="556" width="680" height="132" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="60" y="580" font-size="13" font-weight="700" fill="#1e3a8a">Три глобальных модуля (требование курсовой)</text>
+  <text x="60" y="604" font-size="12" fill="#1e3a8a">1. public  — открытые страницы, доступны любому посетителю по IP-адресу.</text>
+  <text x="60" y="624" font-size="12" fill="#1e3a8a">2. auth    — вход и регистрация; сюда не пускает уже авторизованного (guestGuard).</text>
+  <text x="60" y="644" font-size="12" fill="#1e3a8a">3. cabinet — личный кабинет; без токена authGuard перенаправляет на /auth/login</text>
+  <text x="60" y="664" font-size="12" fill="#1e3a8a">            и сохраняет returnUrl, чтобы вернуть пользователя на нужную страницу.</text>
+  <text x="60" y="682" font-size="12" fill="#1e3a8a">Каждый модуль имеет собственный файл маршрутов и грузится лениво (loadChildren).</text>
+
+  <text x="40" y="722" font-size="12" fill="#64748b">Корневой маршрут «**» → редирект на главную. Внутри модулей catch-all не используется,</text>
+  <text x="40" y="742" font-size="12" fill="#64748b">иначе публичный модуль перехватывал бы /auth и /app.</text>
+</svg>
